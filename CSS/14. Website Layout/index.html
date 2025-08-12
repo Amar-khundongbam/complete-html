@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Layout</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing:border-box ;
+        }
+        body{
+            font-family: sans-serif;
+        }
+        footer, header{
+            background-color: #333;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+        nav{
+            background-color: #444;
+            padding: 10px;
+        }
+        nav a{
+            color: white;
+            margin: 0px 10px;
+            text-decoration: none;
+        }
+        .container{
+            display: flex;
+            padding: 20px;
+        }
+        main{
+            flex: 3;
+            padding: 20px;
+            background-color: #f1f1f1;
+        }
+        aside{
+            background-color: #ddd;
+            flex: 1;
+            padding: 20px;
+        }
+        footer{
+            margin-top: 20px;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+       
+        <h1>Koinabi App!!!</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Contact</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+        </nav>
+
+    </header>
+     <div class="container">
+    <main>
+        <h2>AYABA LOUBA</h2>
+        <P>Yum pandreba (nupa/nupi) khktana eingonda text twbirk o</P>
+    </main>
+
+    <aside>
+        <h3>SHAK KHNGDOKNABI</h3>
+        <P>Hannna detail munna hngnaraba matung unaba(Dating)</P>
+    </aside>
+    </div>
+    <footer>
+        <p>@ 2025 KOINABI APP.All rights reserved.</p>
+    </footer>
+</body>
+</html>

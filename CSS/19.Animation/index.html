@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIMATION</title>
+    <style>
+        .box{
+            background-color: aqua;
+            height: 150px;
+            width: 150px;
+            margin: 100px auto;
+            animation-name: Tomba;
+            animation-duration: 1.5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+
+        }
+        @keyframes Tomba{
+            0%{
+                transform: rotate(360deg);
+            }
+
+        }
+        .buttom{
+            background-color: aqua;
+            height: 150px;
+            width: 150px;
+            margin: 100px auto;
+            animation-name: chaoba;
+            animation-duration: 1.5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+
+        }
+        @keyframes chaoba{
+            0%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(100px);
+            }
+            100%{
+                transform: translateY(0);
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center;">ANIMATION IN CSS</h2>
+    <div class="box"></div>
+    <div class="buttom"></div>
+</body>
+</html>

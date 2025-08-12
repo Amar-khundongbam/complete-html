@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Element</title>
+    <style>
+        div{
+            box-shadow: 2px 2px 5px gray;
+        }
+        h1{
+            text-shadow: 2px 2px 5px yellow;
+        }
+        p::selection{
+            background-color: yellow;
+            color: black;
+        }
+        }
+       p::first-line{
+        color: blue;
+
+       }
+       p::first-letter{
+        color: red;
+        font-size: 200%;
+       }
+
+       h1::before{
+        content:hii,;
+       }
+      
+    </style>
+</head>
+<body>
+    <h1>Welcome!!!</h1>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi quasi accusamus, facilis eum explicabo officia voluptatem voluptatum! Illum nostrum aliquam quis illo repudiandae est odit.</p>
+    </div>
+</body>
+</html>
